@@ -1,0 +1,13 @@
+### Enviar pedido de insumos de panadería
+POST http://localhost:8080/insumos/enviar
+Content-Type: application/json
+
+{
+  "panaderia": "Panadería El Trigal",
+  "fecha": "2026-12-03",
+  "items": [
+    { "insumo": "Harina de trigo", "cantidad": 10, "unidad": "sacos" },
+    { "insumo": "Levadura", "cantidad": 5, "unidad": "kg" },
+    { "insumo": "Azúcar", "cantidad": 20, "unidad": "kg" }
+  ]
+}
